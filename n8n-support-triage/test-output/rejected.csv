@@ -1,0 +1,5 @@
+﻿ticket_id,email,status,problems
+T-1005,,invalid,missing_email
+T-1002,ben.demo@example.com,duplicate,duplicate_ticket_id
+T-1008,not-an-email,invalid,invalid_email
+T-1011,kim.mock@example.net,invalid,missing_message

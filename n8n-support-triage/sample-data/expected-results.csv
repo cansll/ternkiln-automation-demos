@@ -1,0 +1,14 @@
+ticket_id,status,category,priority,problems
+T-1001,ok,billing,normal,
+T-1002,ok,technical,high,
+T-1003,ok,shipping,normal,
+T-1004,ok,account,low,
+T-1005,invalid,,,missing_email
+T-1006,unknown_category,unknown,normal,
+T-1002,duplicate,,,duplicate_ticket_id
+T-1007,ok,billing,high,
+T-1008,invalid,,,invalid_email
+T-1009,ok,technical,normal,
+T-1010,ok,shipping,high,
+T-1011,invalid,,,missing_message
+T-1012,unknown_category,unknown,normal,

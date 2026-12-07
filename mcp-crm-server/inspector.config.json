@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "crm-demo-mcp": {
+      "command": "node",
+      "args": ["build/server.js"],
+      "env": { "CRM_BASE_URL": "http://127.0.0.1:4010" }
+    }
+  }
+}

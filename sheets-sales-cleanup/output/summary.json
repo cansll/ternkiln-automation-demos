@@ -1,0 +1,92 @@
+{
+ "stats": {
+  "raw": 80,
+  "clean": 64,
+  "exceptions": 8,
+  "duplicates": 8
+ },
+ "period": "2026-09-01 to 2026-11-30",
+ "paidRevenue": 30881.64,
+ "paidOrders": 50,
+ "averageOrder": 617.63,
+ "refunded": 4521.5,
+ "cancelled": 7,
+ "byCategory": [
+  {
+   "name": "Electronics",
+   "revenue": 20422,
+   "orders": 13
+  },
+  {
+   "name": "Home & Garden",
+   "revenue": 3798.5,
+   "orders": 12
+  },
+  {
+   "name": "Office Supplies",
+   "revenue": 4597.5,
+   "orders": 12
+  },
+  {
+   "name": "Sports",
+   "revenue": 2063.64,
+   "orders": 13
+  }
+ ],
+ "byRegion": [
+  {
+   "name": "North",
+   "revenue": 7652.44,
+   "orders": 13
+  },
+  {
+   "name": "South",
+   "revenue": 10400.94,
+   "orders": 13
+  },
+  {
+   "name": "East",
+   "revenue": 8042.38,
+   "orders": 13
+  },
+  {
+   "name": "West",
+   "revenue": 4785.88,
+   "orders": 11
+  }
+ ],
+ "byMonth": [
+  {
+   "name": "2026-09",
+   "revenue": 14676.88,
+   "orders": 18
+  },
+  {
+   "name": "2026-10",
+   "revenue": 6382.88,
+   "orders": 17
+  },
+  {
+   "name": "2026-11",
+   "revenue": 9821.88,
+   "orders": 15
+  }
+ ],
+ "topCustomers": [
+  {
+   "name": "Acorn Test Studio",
+   "revenue": 10275.5,
+   "orders": 7
+  },
+  {
+   "name": "Pinecrest Example Ltd",
+   "revenue": 10146.5,
+   "orders": 6
+  },
+  {
+   "name": "Ember Placeholder Inc",
+   "revenue": 2351,
+   "orders": 6
+  }
+ ]
+}

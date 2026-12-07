@@ -1,0 +1,8 @@
+﻿ticket_id,received_at,name,email,tier,category,priority,tags,subject
+T-1001,2026-12-06T22:51:49.876Z,Ava Sample,ava.sample@example.com,standard,billing,normal,"billing, priority:normal",Charged twice this month
+T-1002,2026-12-06T22:51:49.934Z,Ben Demo,ben.demo@example.com,standard,technical,high,"technical, priority:high",App crashes on login
+T-1003,2026-12-06T22:51:49.940Z,Cara Test,cara.test@example.org,standard,shipping,normal,"shipping, priority:normal",Where is my package?
+T-1004,2026-12-06T22:51:49.946Z,Dan Placeholder,dan.placeholder@example.com,standard,account,low,"account, priority:low",Annual plan
+T-1007,2026-12-06T22:51:49.952Z,Gia Sample,gia.sample@example.com,enterprise,billing,high,"billing, priority:high, tier:enterprise",Invoice VAT number
+T-1009,2026-12-06T22:51:49.958Z,Ivy Demo,ivy.demo@example.org,standard,technical,normal,"technical, priority:normal",Export error
+T-1010,2026-12-06T22:51:49.964Z,Jon Test,jon.test@example.com,standard,shipping,high,"shipping, priority:high",Damaged delivery

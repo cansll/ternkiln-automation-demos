@@ -1,0 +1,81 @@
+Order ID,Order Date,Customer,Region,Category,Product,Qty,Unit Price,Status
+ORD-1001,2026-09-01,  ACORN TEST STUDIO ,North,Electronics,USB-C Dock,1,$129.00,Paid
+ORD-1002,08.10.2026,Bluefin Demo Labs,west,home and garden,Planter Set,2.0,34,paid
+ORD-1003,"Nov 14, 2026",Harbor Mock Freight,e,OFFICE SUPPLIES,Paper Case, 3 ,USD 41.00,PAID
+ORD-1004,2026/09/21,Quill Fixture Media,South,Sports,Yoga Mat,4,25.00,Paid 
+ORD-1005,2026-10-28,Pinecrest Example Ltd,south ,Electronics,Wireless Headset,5.0, 89.50 ,Refunded
+ORD-1006,TBD,Northgate Sample Co,north,home and garden,LED Lamp, 6 ,$22.75,paid
+ORD-1007,"Oct 11, 2026",Ember Placeholder Inc,West,OFFICE SUPPLIES,Desk Organizer,1,18.5,PAID
+ORD-1008,2026/11/17,Juniper Dummy Goods,EAST,sport,Water Bottle,2.0,USD 12.00,canceled
+ORD-1009,2026-09-24,Acorn Test Studio,e,Electronics,27in Monitor, 3 ,"1,049.00",Paid
+ORD-1010,31.10.2026,Bluefin Demo Labs,South,home and garden,Tool Kit,4, 149.00 ,paid
+ORD-1011,"Sep 7, 2026",Harbor Mock Freight, NORTH,OFFICE SUPPLIES,Ergo Chair,5.0,$389.00,PAID
+ORD-1012,2026/10/14,  QUILL FIXTURE MEDIA ,W ,Sports & Outdoors,Bike Light, 6 ,39.99,Paid 
+ORD-1013,2026-11-20,Pinecrest Example Ltd,West,Electronics,USB-C Dock,1,,Paid
+ORD-1014,27.09.2026,Northgate Sample Co,EAST,home and garden,Planter Set,2.0,34.00,refunded
+ORD-1015,"Nov 3, 2026",Ember Placeholder Inc,S,OFFICE SUPPLIES,Paper Case, 3 , 41.00 ,PAID
+ORD-1016,2026/09/10,Juniper Dummy Goods,N,Sports,Yoga Mat,4,$25.00,Paid 
+ORD-1017,2026-10-17,Acorn Test Studio,North,Electronics,Wireless Headset,5.0,89.5,Cancelled
+ORD-1018,23.11.2026,Bluefin Demo Labs,W ,home and garden,LED Lamp, 6 ,USD 22.75,paid
+ORD-1019,"Sep 30, 2026",Harbor Mock Freight,East,OFFICE SUPPLIES,Desk Organizer,1,18.50,PAID
+ORD-1020,2026/11/06,Quill Fixture Media,south ,sport,Water Bottle,two, 12.00 ,Paid 
+ORD-1021,2026-09-13,Pinecrest Example Ltd,S,Electronics,27in Monitor, 3 ,"$1,049.00",Paid
+ORD-1022,20.10.2026,Northgate Sample Co,north,home and garden,Tool Kit,4,149,paid
+ORD-1023,"Nov 26, 2026",  EMBER PLACEHOLDER INC ,west,OFFICE SUPPLIES,Ergo Chair,5.0,USD 389.00,Refunded
+ORD-1024,2026/10/03,Juniper Dummy Goods,e,Sports & Outdoors,Bike Light, 6 ,39.99,Paid 
+ORD-1025,2026-11-09,Acorn Test Studio,East,Electronics,USB-C Dock,1, 129.00 ,Paid
+ORD-1026,16.09.2026,Bluefin Demo Labs,south ,home and garden,Planter Set,2.0,$34.00,canceled
+ORD-1027,"Oct 23, 2026",Harbor Mock Freight, NORTH,Misc stuff,Paper Case, 3 ,41,PAID
+ORD-1028,2026/11/29,Quill Fixture Media,West,Sports,Yoga Mat,4,USD 25.00,Paid 
+ORD-1029,2026-10-06,Pinecrest Example Ltd,west,Electronics,Wireless Headset,5.0,89.50,Paid
+ORD-1030,12.11.2026,Northgate Sample Co,e,home and garden,LED Lamp, 6 , 22.75 ,paid
+ORD-1031,"Sep 19, 2026",Ember Placeholder Inc,South,OFFICE SUPPLIES,Desk Organizer,1,$18.50,PAID
+ORD-1032,2026/10/26,Juniper Dummy Goods,N,sport,Water Bottle,2.0,12,refunded
+ORD-1033,2026-09-02,Acorn Test Studio,North,Electronics,27in Monitor, 3 ,USD 1049.00,Paid
+ORD-1034,09.10.2026,  BLUEFIN DEMO LABS ,West,home and garden,Tool Kit,4,-15.00,paid
+ORD-1035,"Nov 15, 2026",Harbor Mock Freight,EAST,OFFICE SUPPLIES,Ergo Chair,5.0, 389.00 ,Cancelled
+ORD-1036,2026/09/22,Quill Fixture Media,S,Sports & Outdoors,Bike Light, 6 ,$39.99,Paid 
+ORD-1037,2026-10-29,Pinecrest Example Ltd,South,Electronics,USB-C Dock,1,129,Paid
+ORD-1038,05.09.2026,Northgate Sample Co,north,home and garden,Planter Set,2.0,USD 34.00,paid
+ORD-1039,"Oct 12, 2026",Ember Placeholder Inc,W ,OFFICE SUPPLIES,Paper Case, 3 ,41.00,PAID
+ORD-1040,2026/11/18,Juniper Dummy Goods,East,Sports,Yoga Mat,4, 25.00 ,Paid 
+ORD-1041,2026-02-30,Acorn Test Studio,EAST,Electronics,Wireless Headset,5.0,$89.50,Refunded
+ORD-1042,01.11.2026,Bluefin Demo Labs,S,home and garden,LED Lamp, 6 ,22.75,paid
+ORD-1043,"Sep 8, 2026",Harbor Mock Freight, NORTH,OFFICE SUPPLIES,Desk Organizer,1,USD 18.50,PAID
+ORD-1044,2026/10/15,Quill Fixture Media,west,sport,Water Bottle,2.0,12.00,canceled
+ORD-1045,2026-11-21,  PINECREST EXAMPLE LTD ,W ,Electronics,27in Monitor, 3 , 1049.00 ,Paid
+ORD-1046,28.09.2026,Northgate Sample Co,East,home and garden,Tool Kit,4,$149.00,paid
+ORD-1047,"Nov 4, 2026",Ember Placeholder Inc,south ,OFFICE SUPPLIES,Ergo Chair,5.0,389,PAID
+ORD-1048,2026/09/11,,N,Sports & Outdoors,Bike Light, 6 ,USD 39.99,Paid 
+ORD-1049,2026-10-18,Acorn Test Studio,North,Electronics,USB-C Dock,1,129.00,Paid
+ORD-1050,24.11.2026,Bluefin Demo Labs,west,home and garden,Planter Set,2.0, 34.00 ,refunded
+ORD-1051,"Oct 1, 2026",Harbor Mock Freight,e,OFFICE SUPPLIES,Paper Case, 3 ,$41.00,PAID
+ORD-1052,2026/11/07,Quill Fixture Media,South,Sports,Yoga Mat,4,25,Paid 
+ORD-1053,2026-09-14,Pinecrest Example Ltd,south ,Electronics,Wireless Headset,5.0,USD 89.50,Cancelled
+ORD-1054,21.10.2026,Northgate Sample Co,north,home and garden,LED Lamp, 6 ,22.75,paid
+,"Nov 27, 2026",Ember Placeholder Inc,West,OFFICE SUPPLIES,Desk Organizer,1, 18.50 ,PAID
+ORD-1056,2026/10/04,  JUNIPER DUMMY GOODS ,EAST,sport,Water Bottle,2.0,$12.00,Paid 
+ORD-1003,"Nov 14, 2026",Harbor Mock Freight,e,OFFICE SUPPLIES,Paper Case, 3 ,USD 41.00,PAID
+ORD-1057,2026-11-10,Acorn Test Studio,e,Electronics,27in Monitor, 3 ,1049,Paid
+ORD-1058,17.09.2026,Bluefin Demo Labs,South,home and garden,Tool Kit,4,USD 149.00,paid
+ORD-1010,31.10.2026,Bluefin Demo Labs,South,home and garden,Tool Kit,4, 149.00 ,paid
+ORD-1059,"Oct 24, 2026",Harbor Mock Freight, NORTH,OFFICE SUPPLIES,Ergo Chair,5.0,389.00,Refunded
+ORD-1060,2026/11/30,Quill Fixture Media,W ,Sports & Outdoors,Bike Light, 6 , 39.99 ,Paid 
+ORD-1018,23.11.2026,Bluefin Demo Labs,W ,home and garden,LED Lamp, 6 ,USD 22.75,paid
+ORD-1061,2026-10-07,Pinecrest Example Ltd,West,Electronics,USB-C Dock,1,$129.00,Paid
+ORD-1062,13.11.2026,Northgate Sample Co,EAST,home and garden,Planter Set,2.0,34,pending?
+ORD-1031,"Sep 19, 2026",Ember Placeholder Inc,South,OFFICE SUPPLIES,Desk Organizer,1,$18.50,PAID
+ORD-1063,"Sep 20, 2026",Ember Placeholder Inc,S,OFFICE SUPPLIES,Paper Case, 3 ,USD 41.00,PAID
+ORD-1064,2026/10/27,Juniper Dummy Goods,N,Sports,Yoga Mat,4,25.00,Paid 
+ORD-1045,2026-11-21,  PINECREST EXAMPLE LTD ,W ,Electronics,27in Monitor, 3 , 1049.00 ,Paid
+ORD-1065,2026-09-03,Acorn Test Studio,North,Electronics,Wireless Headset,5.0, 89.50 ,Paid
+ORD-1066,10.10.2026,Bluefin Demo Labs,W ,home and garden,LED Lamp, 6 ,$22.75,paid
+ ord-1009 ,2026-09-24,Acorn Test Studio,e,Electronics,27in Monitor, 3 ,"1,049.00",Paid
+ORD-1067,"Nov 16, 2026",  HARBOR MOCK FREIGHT ,East,OFFICE SUPPLIES,Desk Organizer,1,18.5,PAID
+ORD-1068,2026/09/23,Quill Fixture Media,south ,sport,Water Bottle,2.0,USD 12.00,refunded
+ ord-1022 ,20.10.2026,Northgate Sample Co,north,home and garden,Tool Kit,4,149,paid
+ORD-1069,2026-10-30,Pinecrest Example Ltd,S,Electronics,27in Monitor, 3 ,"1,049.00",Paid
+ORD-1070,06.09.2026,Northgate Sample Co,north,home and garden,Tool Kit,4, 149.00 ,paid
+ ord-1051 ,"Oct 1, 2026",Harbor Mock Freight,e,OFFICE SUPPLIES,Paper Case, 3 ,$41.00,PAID
+ORD-1071,"Oct 13, 2026",Ember Placeholder Inc,west,OFFICE SUPPLIES,Ergo Chair,5.0,$389.00,Cancelled
+ORD-1072,2026/11/19,Juniper Dummy Goods,e,Sports & Outdoors,Bike Light, 6 ,39.99,Paid 

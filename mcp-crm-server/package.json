@@ -1,0 +1,25 @@
+{
+  "name": "crm-demo-mcp",
+  "version": "1.0.0",
+  "description": "DEMO: MCP server with four CRM tools, wired to a local mock CRM API with sample data.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "bin": { "crm-demo-mcp": "build/server.js" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "mock": "node build/mock-crm.js 4010",
+    "start": "node build/server.js",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "inspector": "npx -y @modelcontextprotocol/inspector@2.17.0 node build/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "5.9.3"
+  }
+}

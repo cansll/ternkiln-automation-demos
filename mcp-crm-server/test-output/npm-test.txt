@@ -1,0 +1,168 @@
+
+> crm-demo-mcp@1.0.0 test
+> npm run build && node --test tests/*.test.mjs
+
+
+> crm-demo-mcp@1.0.0 build
+> tsc -p tsconfig.json
+
+TAP version 13
+# Subtest: server lists exactly the four demo tools with input schemas
+ok 1 - server lists exactly the four demo tools with input schemas
+  ---
+  duration_ms: 223.637508
+  type: 'test'
+  ...
+# Subtest: list_records: success with stage filter
+ok 2 - list_records: success with stage filter
+  ---
+  duration_ms: 47.80215
+  type: 'test'
+  ...
+# Subtest: list_records: empty page past the end
+ok 3 - list_records: empty page past the end
+  ---
+  duration_ms: 4.227357
+  type: 'test'
+  ...
+# Subtest: list_records: limit above 50 is rejected
+ok 4 - list_records: limit above 50 is rejected
+  ---
+  duration_ms: 2.411362
+  type: 'test'
+  ...
+# Subtest: list_records: unexpected stage value is rejected
+ok 5 - list_records: unexpected stage value is rejected
+  ---
+  duration_ms: 1.927592
+  type: 'test'
+  ...
+# Subtest: search_records: success by company
+ok 6 - search_records: success by company
+  ---
+  duration_ms: 4.804996
+  type: 'test'
+  ...
+# Subtest: search_records: no match is an empty result, not an error
+ok 7 - search_records: no match is an empty result, not an error
+  ---
+  duration_ms: 3.257463
+  type: 'test'
+  ...
+# Subtest: search_records: one-character query is rejected
+ok 8 - search_records: one-character query is rejected
+  ---
+  duration_ms: 2.061024
+  type: 'test'
+  ...
+# Subtest: search_records: wrong type is rejected
+ok 9 - search_records: wrong type is rejected
+  ---
+  duration_ms: 1.577512
+  type: 'test'
+  ...
+# Subtest: get_record: success returns notes
+ok 10 - get_record: success returns notes
+  ---
+  duration_ms: 3.649108
+  type: 'test'
+  ...
+# Subtest: get_record: unknown id gives a clear not-found error
+ok 11 - get_record: unknown id gives a clear not-found error
+  ---
+  duration_ms: 3.623751
+  type: 'test'
+  ...
+# Subtest: get_record: malformed id is rejected before any API call
+ok 12 - get_record: malformed id is rejected before any API call
+  ---
+  duration_ms: 1.718083
+  type: 'test'
+  ...
+# Subtest: get_record: missing id is rejected
+ok 13 - get_record: missing id is rejected
+  ---
+  duration_ms: 0.833963
+  type: 'test'
+  ...
+# Subtest: add_note: success, then visible in get_record
+ok 14 - add_note: success, then visible in get_record
+  ---
+  duration_ms: 13.286494
+  type: 'test'
+  ...
+# Subtest: add_note: whitespace-only text is rejected
+ok 15 - add_note: whitespace-only text is rejected
+  ---
+  duration_ms: 1.18983
+  type: 'test'
+  ...
+# Subtest: add_note: unknown record is an error and adds nothing
+ok 16 - add_note: unknown record is an error and adds nothing
+  ---
+  duration_ms: 3.518981
+  type: 'test'
+  ...
+# Subtest: add_note: 501-character note is rejected
+ok 17 - add_note: 501-character note is rejected
+  ---
+  duration_ms: 1.316587
+  type: 'test'
+  ...
+# Subtest: API unreachable: tools return a readable error instead of crashing
+ok 18 - API unreachable: tools return a readable error instead of crashing
+  ---
+  duration_ms: 231.474321
+  type: 'test'
+  ...
+# Subtest: security: CRM text is handed over as labelled data, never in the summary line
+ok 19 - security: CRM text is handed over as labelled data, never in the summary line
+  ---
+  duration_ms: 11.301038
+  type: 'test'
+  ...
+# Subtest: security: tool descriptions tell the client that record text is untrusted
+ok 20 - security: tool descriptions tell the client that record text is untrusted
+  ---
+  duration_ms: 2.487824
+  type: 'test'
+  ...
+# Subtest: security: mock API accepts a note only as application/json
+ok 21 - security: mock API accepts a note only as application/json
+  ---
+  duration_ms: 43.217586
+  type: 'test'
+  ...
+# Subtest: security: mock API answers only requests addressed to this machine (Host header)
+ok 22 - security: mock API answers only requests addressed to this machine (Host header)
+  ---
+  duration_ms: 9.555695
+  type: 'test'
+  ...
+# Subtest: security: mock API bounds paging input and note fields
+ok 23 - security: mock API bounds paging input and note fields
+  ---
+  duration_ms: 19.963668
+  type: 'test'
+  ...
+# Subtest: security: an error text from the CRM API is not passed on to the client
+ok 24 - security: an error text from the CRM API is not passed on to the client
+  ---
+  duration_ms: 195.867109
+  type: 'test'
+  ...
+# Subtest: security: the server refuses to send an API key over plain http to another machine
+ok 25 - security: the server refuses to send an API key over plain http to another machine
+  ---
+  duration_ms: 870.994834
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1889.881908

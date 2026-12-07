@@ -1,0 +1,12 @@
+test_text_cells_never_become_formulas (tests.test_workbook.FormulaTextTest.test_text_cells_never_become_formulas) ... ok
+test_dashboard_has_three_charts (tests.test_workbook.WorkbookTest.test_dashboard_has_three_charts) ... ok
+test_formula_totals_match_script_totals (tests.test_workbook.WorkbookTest.test_formula_totals_match_script_totals) ... ok
+test_no_formula_errors_and_every_formula_has_a_value (tests.test_workbook.WorkbookTest.test_no_formula_errors_and_every_formula_has_a_value) ... ok
+test_row_counts_reconcile (tests.test_workbook.WorkbookTest.test_row_counts_reconcile) ... ok
+test_shares_add_up (tests.test_workbook.WorkbookTest.test_shares_add_up) ... ok
+test_sheets (tests.test_workbook.WorkbookTest.test_sheets) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.927s
+
+OK

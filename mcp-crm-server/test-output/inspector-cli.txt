@@ -1,0 +1,19 @@
+# MCP Inspector CLI (@modelcontextprotocol/inspector@2.17.0) against the local mock CRM, 2026-12-06T22:39:12.398Z
+tools/list -> list_records, search_records, get_record, add_note
+PASS list_records | success | expected ok, got ok | 3 of 3 records in stage \"won\".
+PASS list_records | empty | expected empty, got empty | No records found (offset 500).
+PASS list_records | error (limit out of range) | expected rejected, got rejected | MCP error -32602: Input validation error: Invalid arguments for tool list_records: Too big: expected number to be <=50 at limit
+PASS list_records | unexpected input (injection string as stage) | expected rejected, got rejected | MCP error -32602: Input validation error: Invalid arguments for tool list_records: Invalid option: expected one of \"lead\"|\"qualified\"|\"proposal\"|\"won\"|\"lost\" at
+PASS search_records | success | expected ok, got ok | 3 record(s) match \"harbor\".
+PASS search_records | empty | expected empty, got empty | No records match \"zzz-no-such-company\".
+PASS search_records | error (query too short) | expected rejected, got rejected | MCP error -32602: Input validation error: Invalid arguments for tool search_records: Query needs at least 2 characters at query
+PASS search_records | unexpected input (number instead of text) | expected rejected, got rejected | MCP error -32602: Input validation error: Invalid arguments for tool search_records: Invalid input: expected string, received number at query
+PASS get_record | success | expected ok, got ok | Record C-1001: 1 note(s).
+PASS get_record | error (unknown id) | expected error, got error | Record C-9999 was not found.
+PASS get_record | unexpected input (path traversal) | expected rejected, got rejected | MCP error -32602: Input validation error: Invalid arguments for tool get_record: Record id looks like C-1001 at id
+PASS get_record | empty input (no id) | expected rejected, got rejected | MCP error -32602: Input validation error: Invalid arguments for tool get_record: Invalid input: expected string, received undefined at id
+PASS add_note | success | expected ok, got ok | Note added to C-1002; it now has 1 note(s).
+PASS add_note | error (unknown id) | expected error, got error | Record C-9999 was not found; no note was added.
+PASS add_note | empty input (blank text) | expected rejected, got rejected | MCP error -32602: Input validation error: Invalid arguments for tool add_note: Note text is empty at text
+PASS add_note | unexpected input (501 characters) | expected rejected, got rejected | MCP error -32602: Input validation error: Invalid arguments for tool add_note: Note text is limited to 500 characters at text
+ALL PASS (16 calls)

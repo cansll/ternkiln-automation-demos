@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: workflow JSON is generated from src/ and sample-data/ (not edited by hand)
+ok 1 - workflow JSON is generated from src/ and sample-data/ (not edited by hand)
+  ---
+  duration_ms: 44.56734
+  type: 'test'
+  ...
+# Subtest: no credentials, keys or tokens are stored in the workflow
+ok 2 - no credentials, keys or tokens are stored in the workflow
+  ---
+  duration_ms: 0.652042
+  type: 'test'
+  ...
+# Subtest: paid or credentialed nodes ship disabled as templates
+ok 3 - paid or credentialed nodes ship disabled as templates
+  ---
+  duration_ms: 0.288005
+  type: 'test'
+  ...
+# Subtest: every connection points at an existing node and every write has an error branch
+ok 4 - every connection points at an existing node and every write has an error branch
+  ---
+  duration_ms: 1.761288
+  type: 'test'
+  ...
+# Subtest: rules: every sample ticket gets the expected status, category, priority and problems
+ok 5 - rules: every sample ticket gets the expected status, category, priority and problems
+  ---
+  duration_ms: 3.1914
+  type: 'test'
+  ...
+# Subtest: rules: a ticket id seen in an earlier execution is a duplicate
+ok 6 - rules: a ticket id seen in an earlier execution is a duplicate
+  ---
+  duration_ms: 1.207619
+  type: 'test'
+  ...
+# Subtest: rules: webhook body shape and messy input are normalised
+ok 7 - rules: webhook body shape and messy input are normalised
+  ---
+  duration_ms: 0.693042
+  type: 'test'
+  ...
+# Subtest: rules: non-string fields do not crash the node
+ok 8 - rules: non-string fields do not crash the node
+  ---
+  duration_ms: 1.173448
+  type: 'test'
+  ...
+# Subtest: sample loader in the workflow matches sample-data/tickets.json
+ok 9 - sample loader in the workflow matches sample-data/tickets.json
+  ---
+  duration_ms: 0.927654
+  type: 'test'
+  ...
+# Subtest: security: the webhook asks for a secret header and the file holds no credential
+ok 10 - security: the webhook asks for a secret header and the file holds no credential
+  ---
+  duration_ms: 0.371012
+  type: 'test'
+  ...
+# Subtest: security: text that a spreadsheet would run as a formula is stored as plain text
+ok 11 - security: text that a spreadsheet would run as a formula is stored as plain text
+  ---
+  duration_ms: 4.9718
+  type: 'test'
+  ...
+# Subtest: security: control characters are removed
+ok 12 - security: control characters are removed
+  ---
+  duration_ms: 1.679421
+  type: 'test'
+  ...
+# Subtest: security: field length limits (over-long input is rejected and never stored in full)
+ok 13 - security: field length limits (over-long input is rejected and never stored in full)
+  ---
+  duration_ms: 4.913272
+  type: 'test'
+  ...
+# Subtest: security: ticket id format
+ok 14 - security: ticket id format
+  ---
+  duration_ms: 4.484057
+  type: 'test'
+  ...
+# Subtest: security: a ticket id reused by another sender goes to review instead of being dropped
+ok 15 - security: a ticket id reused by another sender goes to review instead of being dropped
+  ---
+  duration_ms: 2.570555
+  type: 'test'
+  ...
+# Subtest: security: the duplicate memory keeps no email address and stays bounded
+ok 16 - security: the duplicate memory keeps no email address and stays bounded
+  ---
+  duration_ms: 63.002302
+  type: 'test'
+  ...
+# Subtest: security: id_conflict is routed to the review queue and every status has a route
+ok 17 - security: id_conflict is routed to the review queue and every status has a route
+  ---
+  duration_ms: 0.322337
+  type: 'test'
+  ...
+# Subtest: security: the model suggestion is limited to the fixed category list
+ok 18 - security: the model suggestion is limited to the fixed category list
+  ---
+  duration_ms: 7.321706
+  type: 'test'
+  ...
+# Subtest: security: the Google Sheets template writes values as plain text (no formula parsing)
+ok 19 - security: the Google Sheets template writes values as plain text (no formula parsing)
+  ---
+  duration_ms: 0.089266
+  type: 'test'
+  ...
+# Subtest: security: Code nodes use no eval, modules, network or environment access
+ok 20 - security: Code nodes use no eval, modules, network or environment access
+  ---
+  duration_ms: 0.218776
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 232.300709

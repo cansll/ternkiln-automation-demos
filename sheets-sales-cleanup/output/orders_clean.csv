@@ -1,0 +1,65 @@
+order_id,order_date,month,customer,region,category,product,quantity,unit_price,total,status
+ORD-1001,2026-09-01,2026-09,Acorn Test Studio,North,Electronics,USB-C Dock,1,129,129,Paid
+ORD-1002,2026-10-08,2026-10,Bluefin Demo Labs,West,Home & Garden,Planter Set,2,34,68,Paid
+ORD-1003,2026-11-14,2026-11,Harbor Mock Freight,East,Office Supplies,Paper Case,3,41,123,Paid
+ORD-1004,2026-09-21,2026-09,Quill Fixture Media,South,Sports,Yoga Mat,4,25,100,Paid
+ORD-1005,2026-10-28,2026-10,Pinecrest Example Ltd,South,Electronics,Wireless Headset,5,89.5,447.5,Refunded
+ORD-1007,2026-10-11,2026-10,Ember Placeholder Inc,West,Office Supplies,Desk Organizer,1,18.5,18.5,Paid
+ORD-1008,2026-11-17,2026-11,Juniper Dummy Goods,East,Sports,Water Bottle,2,12,24,Cancelled
+ORD-1009,2026-09-24,2026-09,Acorn Test Studio,East,Electronics,27in Monitor,3,1049,3147,Paid
+ORD-1010,2026-10-31,2026-10,Bluefin Demo Labs,South,Home & Garden,Tool Kit,4,149,596,Paid
+ORD-1011,2026-09-07,2026-09,Harbor Mock Freight,North,Office Supplies,Ergo Chair,5,389,1945,Paid
+ORD-1012,2026-10-14,2026-10,Quill Fixture Media,West,Sports,Bike Light,6,39.99,239.94,Paid
+ORD-1014,2026-09-27,2026-09,Northgate Sample Co,East,Home & Garden,Planter Set,2,34,68,Refunded
+ORD-1015,2026-11-03,2026-11,Ember Placeholder Inc,South,Office Supplies,Paper Case,3,41,123,Paid
+ORD-1016,2026-09-10,2026-09,Juniper Dummy Goods,North,Sports,Yoga Mat,4,25,100,Paid
+ORD-1017,2026-10-17,2026-10,Acorn Test Studio,North,Electronics,Wireless Headset,5,89.5,447.5,Cancelled
+ORD-1018,2026-11-23,2026-11,Bluefin Demo Labs,West,Home & Garden,LED Lamp,6,22.75,136.5,Paid
+ORD-1019,2026-09-30,2026-09,Harbor Mock Freight,East,Office Supplies,Desk Organizer,1,18.5,18.5,Paid
+ORD-1021,2026-09-13,2026-09,Pinecrest Example Ltd,South,Electronics,27in Monitor,3,1049,3147,Paid
+ORD-1022,2026-10-20,2026-10,Northgate Sample Co,North,Home & Garden,Tool Kit,4,149,596,Paid
+ORD-1023,2026-11-26,2026-11,Ember Placeholder Inc,West,Office Supplies,Ergo Chair,5,389,1945,Refunded
+ORD-1024,2026-10-03,2026-10,Juniper Dummy Goods,East,Sports,Bike Light,6,39.99,239.94,Paid
+ORD-1025,2026-11-09,2026-11,Acorn Test Studio,East,Electronics,USB-C Dock,1,129,129,Paid
+ORD-1026,2026-09-16,2026-09,Bluefin Demo Labs,South,Home & Garden,Planter Set,2,34,68,Cancelled
+ORD-1028,2026-11-29,2026-11,Quill Fixture Media,West,Sports,Yoga Mat,4,25,100,Paid
+ORD-1029,2026-10-06,2026-10,Pinecrest Example Ltd,West,Electronics,Wireless Headset,5,89.5,447.5,Paid
+ORD-1030,2026-11-12,2026-11,Northgate Sample Co,East,Home & Garden,LED Lamp,6,22.75,136.5,Paid
+ORD-1031,2026-09-19,2026-09,Ember Placeholder Inc,South,Office Supplies,Desk Organizer,1,18.5,18.5,Paid
+ORD-1032,2026-10-26,2026-10,Juniper Dummy Goods,North,Sports,Water Bottle,2,12,24,Refunded
+ORD-1033,2026-09-02,2026-09,Acorn Test Studio,North,Electronics,27in Monitor,3,1049,3147,Paid
+ORD-1035,2026-11-15,2026-11,Harbor Mock Freight,East,Office Supplies,Ergo Chair,5,389,1945,Cancelled
+ORD-1036,2026-09-22,2026-09,Quill Fixture Media,South,Sports,Bike Light,6,39.99,239.94,Paid
+ORD-1037,2026-10-29,2026-10,Pinecrest Example Ltd,South,Electronics,USB-C Dock,1,129,129,Paid
+ORD-1038,2026-09-05,2026-09,Northgate Sample Co,North,Home & Garden,Planter Set,2,34,68,Paid
+ORD-1039,2026-10-12,2026-10,Ember Placeholder Inc,West,Office Supplies,Paper Case,3,41,123,Paid
+ORD-1040,2026-11-18,2026-11,Juniper Dummy Goods,East,Sports,Yoga Mat,4,25,100,Paid
+ORD-1042,2026-11-01,2026-11,Bluefin Demo Labs,South,Home & Garden,LED Lamp,6,22.75,136.5,Paid
+ORD-1043,2026-09-08,2026-09,Harbor Mock Freight,North,Office Supplies,Desk Organizer,1,18.5,18.5,Paid
+ORD-1044,2026-10-15,2026-10,Quill Fixture Media,West,Sports,Water Bottle,2,12,24,Cancelled
+ORD-1045,2026-11-21,2026-11,Pinecrest Example Ltd,West,Electronics,27in Monitor,3,1049,3147,Paid
+ORD-1046,2026-09-28,2026-09,Northgate Sample Co,East,Home & Garden,Tool Kit,4,149,596,Paid
+ORD-1047,2026-11-04,2026-11,Ember Placeholder Inc,South,Office Supplies,Ergo Chair,5,389,1945,Paid
+ORD-1048,2026-09-11,2026-09,(no name),North,Sports,Bike Light,6,39.99,239.94,Paid
+ORD-1049,2026-10-18,2026-10,Acorn Test Studio,North,Electronics,USB-C Dock,1,129,129,Paid
+ORD-1050,2026-11-24,2026-11,Bluefin Demo Labs,West,Home & Garden,Planter Set,2,34,68,Refunded
+ORD-1051,2026-10-01,2026-10,Harbor Mock Freight,East,Office Supplies,Paper Case,3,41,123,Paid
+ORD-1052,2026-11-07,2026-11,Quill Fixture Media,South,Sports,Yoga Mat,4,25,100,Paid
+ORD-1053,2026-09-14,2026-09,Pinecrest Example Ltd,South,Electronics,Wireless Headset,5,89.5,447.5,Cancelled
+ORD-1054,2026-10-21,2026-10,Northgate Sample Co,North,Home & Garden,LED Lamp,6,22.75,136.5,Paid
+ORD-1056,2026-10-04,2026-10,Juniper Dummy Goods,East,Sports,Water Bottle,2,12,24,Paid
+ORD-1057,2026-11-10,2026-11,Acorn Test Studio,East,Electronics,27in Monitor,3,1049,3147,Paid
+ORD-1058,2026-09-17,2026-09,Bluefin Demo Labs,South,Home & Garden,Tool Kit,4,149,596,Paid
+ORD-1059,2026-10-24,2026-10,Harbor Mock Freight,North,Office Supplies,Ergo Chair,5,389,1945,Refunded
+ORD-1060,2026-11-30,2026-11,Quill Fixture Media,West,Sports,Bike Light,6,39.99,239.94,Paid
+ORD-1061,2026-10-07,2026-10,Pinecrest Example Ltd,West,Electronics,USB-C Dock,1,129,129,Paid
+ORD-1063,2026-09-20,2026-09,Ember Placeholder Inc,South,Office Supplies,Paper Case,3,41,123,Paid
+ORD-1064,2026-10-27,2026-10,Juniper Dummy Goods,North,Sports,Yoga Mat,4,25,100,Paid
+ORD-1065,2026-09-03,2026-09,Acorn Test Studio,North,Electronics,Wireless Headset,5,89.5,447.5,Paid
+ORD-1066,2026-10-10,2026-10,Bluefin Demo Labs,West,Home & Garden,LED Lamp,6,22.75,136.5,Paid
+ORD-1067,2026-11-16,2026-11,Harbor Mock Freight,East,Office Supplies,Desk Organizer,1,18.5,18.5,Paid
+ORD-1068,2026-09-23,2026-09,Quill Fixture Media,South,Sports,Water Bottle,2,12,24,Refunded
+ORD-1069,2026-10-30,2026-10,Pinecrest Example Ltd,South,Electronics,27in Monitor,3,1049,3147,Paid
+ORD-1070,2026-09-06,2026-09,Northgate Sample Co,North,Home & Garden,Tool Kit,4,149,596,Paid
+ORD-1071,2026-10-13,2026-10,Ember Placeholder Inc,West,Office Supplies,Ergo Chair,5,389,1945,Cancelled
+ORD-1072,2026-11-19,2026-11,Juniper Dummy Goods,East,Sports,Bike Light,6,39.99,239.94,Paid

@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "raw": 80,
+  "clean": 64,
+  "exceptions": 8,
+  "duplicates": 8
+ },
+ "email": {
+  "dry_run": true,
+  "to": "reports@example.com",
+  "subject": "Weekly sales report: 2026-09-01 to 2026-11-30",
+  "mail_calls": 0
+ },
+ "trigger": [
+  "sendWeeklyReport MONDAY 8:00"
+ ],
+ "charts": [
+  "Paid revenue by category",
+  "Paid revenue by month"
+ ]
+}

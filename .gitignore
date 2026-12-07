@@ -1,0 +1,5 @@
+node_modules/
+build/
+.test-run/
+.n8n-local/
+__pycache__/

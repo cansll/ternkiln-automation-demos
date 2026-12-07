@@ -1,0 +1,18 @@
+{
+  "_note": "SAMPLE DATA. Synthetic support tickets for the demo. Every name and address is invented; example.com is a reserved domain.",
+  "tickets": [
+    {"ticket_id": "T-1001", "email": "ava.sample@example.com", "name": "Ava Sample", "tier": "standard", "subject": "Charged twice this month", "message": "Hi, I was charged twice for my November invoice. Can you check the payment and refund the extra charge?"},
+    {"ticket_id": "T-1002", "email": "ben.demo@example.com", "name": "Ben Demo", "tier": "standard", "subject": "App crashes on login", "message": "The app crashes right after login and our whole team is blocked. Urgent please."},
+    {"ticket_id": "T-1003", "email": "cara.test@example.org", "name": "Cara Test", "tier": "standard", "subject": "Where is my package?", "message": "My order shipped last week but the tracking number has not updated since Monday."},
+    {"ticket_id": "T-1004", "email": "dan.placeholder@example.com", "name": "Dan Placeholder", "tier": "standard", "subject": "Annual plan", "message": "How do I upgrade my subscription to the annual plan?"},
+    {"ticket_id": "T-1005", "email": "", "name": "Eve Fixture", "tier": "standard", "subject": "Refund status", "message": "Any update on my refund?"},
+    {"ticket_id": "T-1006", "email": "finn.mock@example.net", "name": "Finn Mock", "tier": "standard", "subject": "Partnership question", "message": "Do you run a partner program for agencies that resell your service?"},
+    {"ticket_id": "T-1002", "email": "ben.demo@example.com", "name": "Ben Demo", "tier": "standard", "subject": "App crashes on login", "message": "Sending again: the app crashes right after login."},
+    {"ticket_id": "T-1007", "email": "gia.sample@example.com", "name": "Gia Sample", "tier": "enterprise", "subject": "Invoice VAT number", "message": "Our invoice is missing the VAT number, finance cannot approve the payment without it."},
+    {"ticket_id": "T-1008", "email": "not-an-email", "name": "Hal Fake", "tier": "standard", "subject": "Login problem", "message": "I cannot reset my password."},
+    {"ticket_id": "T-1009", "email": "ivy.demo@example.org", "name": "Ivy Demo", "tier": "standard", "subject": "Export error", "message": "Exporting the monthly report returns error 500."},
+    {"ticket_id": "T-1010", "email": "jon.test@example.com", "name": "Jon Test", "tier": "standard", "subject": "Damaged delivery", "message": "The package arrived damaged. I need a replacement shipped asap."},
+    {"ticket_id": "T-1011", "email": "kim.mock@example.net", "name": "Kim Mock", "tier": "standard", "subject": "Hello", "message": "   "},
+    {"ticket_id": "T-1012", "email": "lea.sample@example.com", "name": "Lea Sample", "tier": "standard", "subject": "Office visit", "message": "Can I visit your office next week to meet the team?"}
+  ]
+}

@@ -1,0 +1,25 @@
+# node tests/n8n-e2e.mjs  (2026-12-06T22:53:04.648Z)
+n8n version: 2.49.9
+PASS import: workflow and a throwaway Header Auth credential imported into a fresh n8n database
+PASS manual run: 13 sample tickets -> 7 triaged, 2 review queue, 4 rejected; 13 log lines
+PASS error branch: missing output folder stops the run with 'Could not write an output file ...'
+PASS file as shipped: manual sample run works before any credential is set (13 log lines)
+PASS model output check: a listed category is kept (" Billing\n" -> billing), anything else becomes "other" (formula text never reaches the CSV)
+PASS webhook no secret header: HTTP 403
+PASS webhook wrong secret: HTTP 403
+PASS webhook secret in the wrong header: HTTP 403
+PASS webhook without the secret: no run started, nothing written
+PASS webhook with no credential picked (publish refused:   - Missing required credential: httpHeaderAuth): HTTP 404, nothing processed
+PASS webhook valid ticket: HTTP 200 {"ticket_id":"T-3001","status":"ok","category":"billing","priority":"normal","problems":""}
+PASS webhook same ticket sent again: HTTP 200 {"ticket_id":"T-3001","status":"duplicate","category":"","priority":"","problems":"duplicate_ticket_id"}
+PASS webhook missing email: HTTP 422 {"ticket_id":"T-3002","status":"invalid","category":"","priority":"","problems":"missing_email"}
+PASS webhook unknown category: HTTP 200 {"ticket_id":"T-3003","status":"unknown_category","category":"unknown","priority":"normal","problems":""}
+PASS webhook urgent outage: HTTP 200 {"ticket_id":"T-3004","status":"ok","category":"technical","priority":"high","problems":""}
+PASS webhook formula text in subject and name: HTTP 200 {"ticket_id":"T-3005","status":"ok","category":"billing","priority":"normal","problems":""}
+PASS webhook same ticket id from another sender: HTTP 200 {"ticket_id":"T-3001","status":"id_conflict","category":"billing","priority":"normal","problems":"ticket_id_reused"}
+PASS webhook over-long subject: HTTP 422 {"ticket_id":"T-3006","status":"invalid","category":"","priority":"","problems":"too_long_subject"}
+PASS webhook wrong type: HTTP 422 {"ticket_id":"","status":"invalid","category":"","priority":"","problems":"invalid_type_ticket_id"}
+PASS local log: triage-log.jsonl has 22 lines (13 manual + 9 webhook)
+PASS formula text: stored with a leading apostrophe; no cell in any CSV starts with = + - @
+PASS reused ticket id: kept for review (reason id_conflict), not dropped as a duplicate
+ALL PASS

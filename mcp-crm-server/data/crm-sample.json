@@ -1,0 +1,246 @@
+{
+ "_note": "SAMPLE DATA. Synthetic CRM records for the demo. Names, companies and addresses are invented; example.com is a reserved domain.",
+ "stages": [
+  "lead",
+  "qualified",
+  "proposal",
+  "won",
+  "lost"
+ ],
+ "records": [
+  {
+   "id": "C-1001",
+   "name": "Ava Sample",
+   "email": "ava.sample@example.com",
+   "company": "Northgate Sample Co",
+   "stage": "lead",
+   "deal_value_usd": 0,
+   "owner": "Rep A",
+   "created": "2026-01-01",
+   "notes": [
+    {
+     "at": "2026-11-01T10:00:00Z",
+     "author": "Rep A",
+     "text": "Intro call done, follow up next week."
+    }
+   ]
+  },
+  {
+   "id": "C-1002",
+   "name": "Ben Demo",
+   "email": "ben.demo@example.com",
+   "company": "Bluefin Demo Labs",
+   "stage": "qualified",
+   "deal_value_usd": 1200,
+   "owner": "Rep B",
+   "created": "2026-02-04",
+   "notes": []
+  },
+  {
+   "id": "C-1003",
+   "name": "Cara Test",
+   "email": "cara.test@example.com",
+   "company": "Acorn Test Studio",
+   "stage": "proposal",
+   "deal_value_usd": 3400,
+   "owner": "Rep C",
+   "created": "2026-03-07",
+   "notes": []
+  },
+  {
+   "id": "C-1004",
+   "name": "Dan Mock",
+   "email": "dan.mock@example.com",
+   "company": "Harbor Mock Freight",
+   "stage": "won",
+   "deal_value_usd": 5600,
+   "owner": "Rep A",
+   "created": "2026-04-10",
+   "notes": [
+    {
+     "at": "2026-11-04T10:00:00Z",
+     "author": "Rep A",
+     "text": "Intro call done, follow up next week."
+    }
+   ]
+  },
+  {
+   "id": "C-1005",
+   "name": "Eve Fixture",
+   "email": "eve.fixture@example.com",
+   "company": "Quill Fixture Media",
+   "stage": "lost",
+   "deal_value_usd": 800,
+   "owner": "Rep B",
+   "created": "2026-05-13",
+   "notes": []
+  },
+  {
+   "id": "C-1006",
+   "name": "Finn Placeholder",
+   "email": "finn.placeholder@example.com",
+   "company": "Pinecrest Example Ltd",
+   "stage": "lead",
+   "deal_value_usd": 0,
+   "owner": "Rep C",
+   "created": "2026-06-16",
+   "notes": []
+  },
+  {
+   "id": "C-1007",
+   "name": "Gia Sample",
+   "email": "gia.sample@example.com",
+   "company": "Northgate Sample Co",
+   "stage": "qualified",
+   "deal_value_usd": 9900,
+   "owner": "Rep A",
+   "created": "2026-07-19",
+   "notes": [
+    {
+     "at": "2026-11-07T10:00:00Z",
+     "author": "Rep A",
+     "text": "Intro call done, follow up next week."
+    }
+   ]
+  },
+  {
+   "id": "C-1008",
+   "name": "Hal Demo",
+   "email": "hal.demo@example.com",
+   "company": "Bluefin Demo Labs",
+   "stage": "proposal",
+   "deal_value_usd": 450,
+   "owner": "Rep B",
+   "created": "2026-08-22",
+   "notes": []
+  },
+  {
+   "id": "C-1009",
+   "name": "Ivy Test",
+   "email": "ivy.test@example.com",
+   "company": "Acorn Test Studio",
+   "stage": "won",
+   "deal_value_usd": 0,
+   "owner": "Rep C",
+   "created": "2026-09-25",
+   "notes": []
+  },
+  {
+   "id": "C-1010",
+   "name": "Jon Mock",
+   "email": "jon.mock@example.com",
+   "company": "Harbor Mock Freight",
+   "stage": "lost",
+   "deal_value_usd": 1200,
+   "owner": "Rep A",
+   "created": "2026-10-01",
+   "notes": [
+    {
+     "at": "2026-11-10T10:00:00Z",
+     "author": "Rep A",
+     "text": "Intro call done, follow up next week."
+    }
+   ]
+  },
+  {
+   "id": "C-1011",
+   "name": "Kim Fixture",
+   "email": "kim.fixture@example.com",
+   "company": "Quill Fixture Media",
+   "stage": "lead",
+   "deal_value_usd": 0,
+   "owner": "Rep B",
+   "created": "2026-01-04",
+   "notes": []
+  },
+  {
+   "id": "C-1012",
+   "name": "Lea Placeholder",
+   "email": "lea.placeholder@example.com",
+   "company": "Pinecrest Example Ltd",
+   "stage": "qualified",
+   "deal_value_usd": 5600,
+   "owner": "Rep C",
+   "created": "2026-02-07",
+   "notes": []
+  },
+  {
+   "id": "C-1013",
+   "name": "Max Sample",
+   "email": "max.sample@example.com",
+   "company": "Northgate Sample Co",
+   "stage": "proposal",
+   "deal_value_usd": 800,
+   "owner": "Rep A",
+   "created": "2026-03-10",
+   "notes": [
+    {
+     "at": "2026-11-13T10:00:00Z",
+     "author": "Rep A",
+     "text": "Intro call done, follow up next week."
+    }
+   ]
+  },
+  {
+   "id": "C-1014",
+   "name": "Nia Demo",
+   "email": "nia.demo@example.com",
+   "company": "Bluefin Demo Labs",
+   "stage": "won",
+   "deal_value_usd": 2500,
+   "owner": "Rep B",
+   "created": "2026-04-13",
+   "notes": []
+  },
+  {
+   "id": "C-1015",
+   "name": "Oli Test",
+   "email": "oli.test@example.com",
+   "company": "Acorn Test Studio",
+   "stage": "lost",
+   "deal_value_usd": 9900,
+   "owner": "Rep C",
+   "created": "2026-05-16",
+   "notes": []
+  },
+  {
+   "id": "C-1016",
+   "name": "Pia Mock",
+   "email": "pia.mock@example.com",
+   "company": "Harbor Mock Freight",
+   "stage": "lead",
+   "deal_value_usd": 0,
+   "owner": "Rep A",
+   "created": "2026-06-19",
+   "notes": [
+    {
+     "at": "2026-11-16T10:00:00Z",
+     "author": "Rep A",
+     "text": "Intro call done, follow up next week."
+    }
+   ]
+  },
+  {
+   "id": "C-1017",
+   "name": "Ray Fixture",
+   "email": "ray.fixture@example.com",
+   "company": "Quill Fixture Media",
+   "stage": "qualified",
+   "deal_value_usd": 0,
+   "owner": "Rep B",
+   "created": "2026-07-22",
+   "notes": []
+  },
+  {
+   "id": "C-1018",
+   "name": "Sol Placeholder",
+   "email": "sol.placeholder@example.com",
+   "company": "Pinecrest Example Ltd",
+   "stage": "proposal",
+   "deal_value_usd": 1200,
+   "owner": "Rep C",
+   "created": "2026-08-25",
+   "notes": []
+  }
+ ]
+}

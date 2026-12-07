@@ -1,0 +1,17 @@
+raw_row,order_id,reason,raw_values
+7,ORD-1006,invalid_date,ORD-1006 | TBD | Northgate Sample Co | north | home and garden | LED Lamp | 6 | $22.75 | paid
+14,ORD-1013,missing_price,ORD-1013 | 2026-11-20 | Pinecrest Example Ltd | West | Electronics | USB-C Dock | 1 |  | Paid
+21,ORD-1020,invalid_quantity,ORD-1020 | 2026/11/06 | Quill Fixture Media | south | sport | Water Bottle | two | 12.00 | Paid
+28,ORD-1027,unknown_category,"ORD-1027 | Oct 23, 2026 | Harbor Mock Freight | NORTH | Misc stuff | Paper Case | 3 | 41 | PAID"
+35,ORD-1034,invalid_price,ORD-1034 | 09.10.2026 | BLUEFIN DEMO LABS | West | home and garden | Tool Kit | 4 | -15.00 | paid
+42,ORD-1041,invalid_date,ORD-1041 | 2026-02-30 | Acorn Test Studio | EAST | Electronics | Wireless Headset | 5.0 | $89.50 | Refunded
+56,,missing_order_id," | Nov 27, 2026 | Ember Placeholder Inc | West | OFFICE SUPPLIES | Desk Organizer | 1 | 18.50 | PAID"
+58,ORD-1003,duplicate_of_row_4,"ORD-1003 | Nov 14, 2026 | Harbor Mock Freight | e | OFFICE SUPPLIES | Paper Case | 3 | USD 41.00 | PAID"
+61,ORD-1010,duplicate_of_row_11,ORD-1010 | 31.10.2026 | Bluefin Demo Labs | South | home and garden | Tool Kit | 4 | 149.00 | paid
+64,ORD-1018,duplicate_of_row_19,ORD-1018 | 23.11.2026 | Bluefin Demo Labs | W | home and garden | LED Lamp | 6 | USD 22.75 | paid
+66,ORD-1062,unknown_status,ORD-1062 | 13.11.2026 | Northgate Sample Co | EAST | home and garden | Planter Set | 2.0 | 34 | pending?
+67,ORD-1031,duplicate_of_row_32,"ORD-1031 | Sep 19, 2026 | Ember Placeholder Inc | South | OFFICE SUPPLIES | Desk Organizer | 1 | $18.50 | PAID"
+70,ORD-1045,duplicate_of_row_46,ORD-1045 | 2026-11-21 | PINECREST EXAMPLE LTD | W | Electronics | 27in Monitor | 3 | 1049.00 | Paid
+73,ord-1009,duplicate_of_row_10,"ord-1009 | 2026-09-24 | Acorn Test Studio | e | Electronics | 27in Monitor | 3 | 1,049.00 | Paid"
+76,ord-1022,duplicate_of_row_23,ord-1022 | 20.10.2026 | Northgate Sample Co | north | home and garden | Tool Kit | 4 | 149 | paid
+79,ord-1051,duplicate_of_row_52,"ord-1051 | Oct 1, 2026 | Harbor Mock Freight | e | OFFICE SUPPLIES | Paper Case | 3 | $41.00 | PAID"
