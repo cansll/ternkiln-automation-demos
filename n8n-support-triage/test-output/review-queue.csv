@@ -1,3 +1,3 @@
-﻿ticket_id,email,subject,message,reason,suggested_category
-T-1006,finn.mock@example.net,Partnership question,Do you run a partner program for agencies that resell your service?,unknown_category,
-T-1012,lea.sample@example.com,Office visit,Can I visit your office next week to meet the team?,unknown_category,
+﻿ticket_id,reason,ai_status,ai_note,ai_category,rule_category,priority,confidence,draft_reply,used_tools,crm_status,crm_plan,crm_note,email,subject,message
+T-1006,unknown_category,ok,,other,unknown,normal,0.7,"Hi, thanks for getting in touch about ""Partnership question"". Agencies and resellers can apply to the partner programme from the partners page; applications are answered within two weeks. Your agency plan is included in this. We will follow up shortly.","lookup_customer, search_knowledge_base",found,agency,,finn.mock@example.net,Partnership question,Do you run a partner program for agencies that resell your service?
+T-1012,unknown_category,ok,,other,unknown,normal,0.7,"Hi, thanks for getting in touch about ""Office visit"". The team works remotely and has no public office. Meetings are arranged by video call through support. Your starter plan is included in this. We will follow up shortly.","lookup_customer, search_knowledge_base",found,starter,,lea.sample@example.com,Office visit,Can I visit your office next week to meet the team?

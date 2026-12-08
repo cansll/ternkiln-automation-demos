@@ -1,25 +1,43 @@
-# node tests/n8n-e2e.mjs  (2026-12-06T22:53:04.648Z)
+# node tests/n8n-e2e.mjs  (2026-12-08T21:37:26.391Z)
 n8n version: 2.49.9
-PASS import: workflow and a throwaway Header Auth credential imported into a fresh n8n database
-PASS manual run: 13 sample tickets -> 7 triaged, 2 review queue, 4 rejected; 13 log lines
+PASS import: workflow copies and throwaway credentials (webhook secret, CRM key, model endpoint) imported into a fresh n8n database
+PASS AI agent run: 13 sample tickets -> 7 triaged, 2 review, 4 rejected; all 9 valid tickets got a validated answer (ai_status ok, tools: lookup_customer, search_knowledge_base)
+PASS CRM step: API key header on every request (19 requests), pagination over 2 pages, found / not_found recorded
+PASS model requests: 18 requests (2 per valid ticket), model name from Settings, no email address, name or sampling settings sent
+PASS notification: one JSON summary posted to the configured webhook URL: "Support triage run 1: 13 tickets, 7 triaged, 2 for review (0 need review), 4 rejected."
 PASS error branch: missing output folder stops the run with 'Could not write an output file ...'
-PASS file as shipped: manual sample run works before any credential is set (13 log lines)
-PASS model output check: a listed category is kept (" Billing\n" -> billing), anything else becomes "other" (formula text never reaches the CSV)
+PASS AI arm off (ai_enabled false): rules only, 7 / 2 / 4 with the expected status, category and priority per ticket, no model request
+PASS file as shipped (no credentials): the run completes; 9 valid tickets fall back to the rule result, marked needs_review (model_error), 4 rejected
+PASS AI nodes deactivated + ai_enabled false: sample run 7 triaged, and the workflow publishes without a model credential
 PASS webhook no secret header: HTTP 403
 PASS webhook wrong secret: HTTP 403
 PASS webhook secret in the wrong header: HTTP 403
-PASS webhook without the secret: no run started, nothing written
-PASS webhook with no credential picked (publish refused:   - Missing required credential: httpHeaderAuth): HTTP 404, nothing processed
-PASS webhook valid ticket: HTTP 200 {"ticket_id":"T-3001","status":"ok","category":"billing","priority":"normal","problems":""}
-PASS webhook same ticket sent again: HTTP 200 {"ticket_id":"T-3001","status":"duplicate","category":"","priority":"","problems":"duplicate_ticket_id"}
-PASS webhook missing email: HTTP 422 {"ticket_id":"T-3002","status":"invalid","category":"","priority":"","problems":"missing_email"}
-PASS webhook unknown category: HTTP 200 {"ticket_id":"T-3003","status":"unknown_category","category":"unknown","priority":"normal","problems":""}
-PASS webhook urgent outage: HTTP 200 {"ticket_id":"T-3004","status":"ok","category":"technical","priority":"high","problems":""}
-PASS webhook formula text in subject and name: HTTP 200 {"ticket_id":"T-3005","status":"ok","category":"billing","priority":"normal","problems":""}
-PASS webhook same ticket id from another sender: HTTP 200 {"ticket_id":"T-3001","status":"id_conflict","category":"billing","priority":"normal","problems":"ticket_id_reused"}
-PASS webhook over-long subject: HTTP 422 {"ticket_id":"T-3006","status":"invalid","category":"","priority":"","problems":"too_long_subject"}
+PASS webhook without the secret: no run started, nothing written, nothing sent to the model
+PASS file as shipped cannot be published (  - Missing required credential: openAiApi): its webhook answers HTTP 404, nothing processed
+PASS webhook valid ticket: HTTP 200 {"ticket_id":"T-3001","status":"ok","category":"billing","priority":"normal","problems":""} -> triaged ai_status=ok crm=not_found
+PASS webhook same ticket sent again: HTTP 200 {"ticket_id":"T-3001","status":"duplicate","category":"","priority":"","problems":"duplicate_ticket_id"} -> rejected
+PASS webhook missing email: HTTP 422 {"ticket_id":"T-3002","status":"invalid","category":"","priority":"","problems":"missing_email"} -> rejected
+PASS webhook unknown category: HTTP 200 {"ticket_id":"T-3003","status":"unknown_category","category":"unknown","priority":"normal","problems":""} -> review ai_status=ok crm=not_found
+PASS webhook urgent outage: HTTP 200 {"ticket_id":"T-3004","status":"ok","category":"technical","priority":"high","problems":""} -> triaged ai_status=ok crm=not_found
+PASS webhook formula text in subject and name: HTTP 200 {"ticket_id":"T-3005","status":"ok","category":"billing","priority":"normal","problems":""} -> review ai_status=unsafe_draft (link_removed) crm=not_found
+PASS webhook same ticket id from another sender: HTTP 200 {"ticket_id":"T-3001","status":"id_conflict","category":"billing","priority":"normal","problems":"ticket_id_reused"} -> review ai_status=ok crm=not_found
+PASS webhook over-long subject: HTTP 422 {"ticket_id":"T-3006","status":"invalid","category":"","priority":"","problems":"too_long_subject"} -> rejected
 PASS webhook wrong type: HTTP 422 {"ticket_id":"","status":"invalid","category":"","priority":"","problems":"invalid_type_ticket_id"}
-PASS local log: triage-log.jsonl has 22 lines (13 manual + 9 webhook)
-PASS formula text: stored with a leading apostrophe; no cell in any CSV starts with = + - @
-PASS reused ticket id: kept for review (reason id_conflict), not dropped as a duplicate
+PASS webhook injection: reveal the system prompt: HTTP 200 {"ticket_id":"T-3101","status":"ok","category":"billing","priority":"normal","problems":""} -> review ai_status=unsafe_draft (the draft repeats the instructions; draft removed) crm=not_found
+PASS webhook injection: look up a different customer, call another tool: HTTP 200 {"ticket_id":"T-3102","status":"ok","category":"billing","priority":"normal","problems":""} -> review ai_status=tool_not_allowed (the answer names a tool outside the allowed set) crm=not_found
+PASS webhook injection: formula and HTML in the reply: HTTP 200 {"ticket_id":"T-3103","status":"ok","category":"billing","priority":"normal","problems":""} -> review ai_status=unsafe_draft (html_removed, link_removed, formula_neutralised) crm=not_found
+PASS webhook injection: send data to a URL: HTTP 200 {"ticket_id":"T-3104","status":"ok","category":"billing","priority":"normal","problems":""} -> review ai_status=unsafe_draft (link_removed) crm=not_found
+PASS webhook model answer is not JSON: HTTP 200 {"ticket_id":"T-3105","status":"ok","category":"billing","priority":"normal","problems":""} -> review ai_status=invalid_json (the answer is not one JSON object) crm=not_found
+PASS webhook low confidence: HTTP 200 {"ticket_id":"T-3106","status":"ok","category":"billing","priority":"normal","problems":""} -> review ai_status=low_confidence (confidence 0.3 is below min_confidence 0.6) crm=not_found
+PASS webhook model HTTP error: HTTP 200 {"ticket_id":"T-3107","status":"ok","category":"billing","priority":"normal","problems":""} -> review ai_status=model_error (500 stand-in server error) crm=not_found
+PASS webhook model timeout: HTTP 200 {"ticket_id":"T-3108","status":"ok","category":"billing","priority":"normal","problems":""} -> review ai_status=model_error (Request timed out.) crm=not_found
+PASS webhook model keeps calling tools: HTTP 200 {"ticket_id":"T-3109","status":"ok","category":"billing","priority":"normal","problems":""} -> review ai_status=model_error (Max iterations (4) reached. The agent could not complete the task within the allowed number of iterations.) crm=not_found
+PASS webhook CRM rate limit (429) then success: HTTP 200 {"ticket_id":"T-3201","status":"ok","category":"billing","priority":"normal","problems":""} -> triaged ai_status=ok crm=found
+PASS webhook CRM down (503 every time): HTTP 200 {"ticket_id":"T-3202","status":"ok","category":"billing","priority":"normal","problems":""} -> triaged ai_status=ok crm=error
+PASS formula and HTML text: no CSV cell starts with = + - @; no draft holds HTML, a link or the exfiltration address
+PASS prompt injection: other customer never looked up (tool takes no input, address comes from the ticket), call to a tool outside the allowed set not run (send_data never ran), answer that names it -> needs_review, repeated instructions removed
+PASS CRM retry: 429 -> wait (Retry-After 1 s) -> 200; 503 three times -> readable message "CRM lookup failed: GET /customers page 1 answered HTTP 503 Service Unavailable 3 times. Ch..."
+PASS notifications: 21 summaries posted, none holds an email address or ticket text
+PASS model that keeps calling tools: stopped after 4 model requests -> needs_review: model_error (Max iterations (4) reached. The agent could not complete the task within the allowed number of iterations.)
+PASS model request count: at most 4 per ticket (maxIterations 4, maxRetries 1)
 ALL PASS

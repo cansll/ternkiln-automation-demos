@@ -2,129 +2,207 @@ TAP version 13
 # Subtest: workflow JSON is generated from src/ and sample-data/ (not edited by hand)
 ok 1 - workflow JSON is generated from src/ and sample-data/ (not edited by hand)
   ---
-  duration_ms: 44.56734
+  duration_ms: 41.848041
   type: 'test'
   ...
 # Subtest: no credentials, keys or tokens are stored in the workflow
 ok 2 - no credentials, keys or tokens are stored in the workflow
   ---
-  duration_ms: 0.652042
+  duration_ms: 3.559096
   type: 'test'
   ...
-# Subtest: paid or credentialed nodes ship disabled as templates
-ok 3 - paid or credentialed nodes ship disabled as templates
+# Subtest: AI arm ships switched on, without credentials; only the Google Sheets template is disabled
+ok 3 - AI arm ships switched on, without credentials; only the Google Sheets template is disabled
   ---
-  duration_ms: 0.288005
+  duration_ms: 0.922553
+  type: 'test'
+  ...
+# Subtest: AI nodes use the type versions n8n 2.49.9 ships, the model name comes from Settings, no sampling settings
+ok 4 - AI nodes use the type versions n8n 2.49.9 ships, the model name comes from Settings, no sampling settings
+  ---
+  duration_ms: 0.207301
   type: 'test'
   ...
 # Subtest: every connection points at an existing node and every write has an error branch
-ok 4 - every connection points at an existing node and every write has an error branch
+ok 5 - every connection points at an existing node and every write has an error branch
   ---
-  duration_ms: 1.761288
+  duration_ms: 0.317749
   type: 'test'
   ...
 # Subtest: rules: every sample ticket gets the expected status, category, priority and problems
-ok 5 - rules: every sample ticket gets the expected status, category, priority and problems
+ok 6 - rules: every sample ticket gets the expected status, category, priority and problems
   ---
-  duration_ms: 3.1914
+  duration_ms: 2.664278
   type: 'test'
   ...
 # Subtest: rules: a ticket id seen in an earlier execution is a duplicate
-ok 6 - rules: a ticket id seen in an earlier execution is a duplicate
+ok 7 - rules: a ticket id seen in an earlier execution is a duplicate
   ---
-  duration_ms: 1.207619
+  duration_ms: 1.27089
   type: 'test'
   ...
 # Subtest: rules: webhook body shape and messy input are normalised
-ok 7 - rules: webhook body shape and messy input are normalised
+ok 8 - rules: webhook body shape and messy input are normalised
   ---
-  duration_ms: 0.693042
+  duration_ms: 1.388034
   type: 'test'
   ...
 # Subtest: rules: non-string fields do not crash the node
-ok 8 - rules: non-string fields do not crash the node
+ok 9 - rules: non-string fields do not crash the node
   ---
-  duration_ms: 1.173448
+  duration_ms: 1.628778
   type: 'test'
   ...
 # Subtest: sample loader in the workflow matches sample-data/tickets.json
-ok 9 - sample loader in the workflow matches sample-data/tickets.json
+ok 10 - sample loader in the workflow matches sample-data/tickets.json
   ---
-  duration_ms: 0.927654
+  duration_ms: 1.064081
   type: 'test'
   ...
 # Subtest: security: the webhook asks for a secret header and the file holds no credential
-ok 10 - security: the webhook asks for a secret header and the file holds no credential
+ok 11 - security: the webhook asks for a secret header and the file holds no credential
   ---
-  duration_ms: 0.371012
+  duration_ms: 0.203289
   type: 'test'
   ...
 # Subtest: security: text that a spreadsheet would run as a formula is stored as plain text
-ok 11 - security: text that a spreadsheet would run as a formula is stored as plain text
+ok 12 - security: text that a spreadsheet would run as a formula is stored as plain text
   ---
-  duration_ms: 4.9718
+  duration_ms: 4.43268
   type: 'test'
   ...
 # Subtest: security: control characters are removed
-ok 12 - security: control characters are removed
+ok 13 - security: control characters are removed
   ---
-  duration_ms: 1.679421
+  duration_ms: 0.606542
   type: 'test'
   ...
 # Subtest: security: field length limits (over-long input is rejected and never stored in full)
-ok 13 - security: field length limits (over-long input is rejected and never stored in full)
+ok 14 - security: field length limits (over-long input is rejected and never stored in full)
   ---
-  duration_ms: 4.913272
+  duration_ms: 4.788693
   type: 'test'
   ...
 # Subtest: security: ticket id format
-ok 14 - security: ticket id format
+ok 15 - security: ticket id format
   ---
-  duration_ms: 4.484057
+  duration_ms: 4.151686
   type: 'test'
   ...
 # Subtest: security: a ticket id reused by another sender goes to review instead of being dropped
-ok 15 - security: a ticket id reused by another sender goes to review instead of being dropped
+ok 16 - security: a ticket id reused by another sender goes to review instead of being dropped
   ---
-  duration_ms: 2.570555
+  duration_ms: 2.021476
   type: 'test'
   ...
 # Subtest: security: the duplicate memory keeps no email address and stays bounded
-ok 16 - security: the duplicate memory keeps no email address and stays bounded
+ok 17 - security: the duplicate memory keeps no email address and stays bounded
   ---
-  duration_ms: 63.002302
+  duration_ms: 79.929657
   type: 'test'
   ...
-# Subtest: security: id_conflict is routed to the review queue and every status has a route
-ok 17 - security: id_conflict is routed to the review queue and every status has a route
+# Subtest: security: every route has an output and every loop step finds its way back (no ticket is lost)
+ok 18 - security: every route has an output and every loop step finds its way back (no ticket is lost)
   ---
-  duration_ms: 0.322337
+  duration_ms: 0.409717
   type: 'test'
   ...
-# Subtest: security: the model suggestion is limited to the fixed category list
-ok 18 - security: the model suggestion is limited to the fixed category list
+# Subtest: security: tool and API addresses come only from Settings, never from ticket text or the model
+ok 19 - security: tool and API addresses come only from Settings, never from ticket text or the model
   ---
-  duration_ms: 7.321706
-  type: 'test'
-  ...
-# Subtest: security: the Google Sheets template writes values as plain text (no formula parsing)
-ok 19 - security: the Google Sheets template writes values as plain text (no formula parsing)
-  ---
-  duration_ms: 0.089266
+  duration_ms: 0.336593
   type: 'test'
   ...
 # Subtest: security: Code nodes use no eval, modules, network or environment access
 ok 20 - security: Code nodes use no eval, modules, network or environment access
   ---
-  duration_ms: 0.218776
+  duration_ms: 0.228763
   type: 'test'
   ...
-1..20
-# tests 20
+# Subtest: security: the Google Sheets template writes values as plain text (no formula parsing)
+ok 21 - security: the Google Sheets template writes values as plain text (no formula parsing)
+  ---
+  duration_ms: 0.043351
+  type: 'test'
+  ...
+# Subtest: AI check: a valid answer is accepted and replaces the rule category and priority
+ok 22 - AI check: a valid answer is accepted and replaces the rule category and priority
+  ---
+  duration_ms: 4.420423
+  type: 'test'
+  ...
+# Subtest: AI check: anything wrong falls back to the rule result and is marked needs_review
+ok 23 - AI check: anything wrong falls back to the rule result and is marked needs_review
+  ---
+  duration_ms: 8.01104
+  type: 'test'
+  ...
+# Subtest: AI check: drafts with HTML, links, formulas or the instructions are cleaned and sent to review
+ok 24 - AI check: drafts with HTML, links, formulas or the instructions are cleaned and sent to review
+  ---
+  duration_ms: 7.581891
+  type: 'test'
+  ...
+# Subtest: AI check: AI arm off or ticket rejected -> rule result, no review flag
+ok 25 - AI check: AI arm off or ticket rejected -> rule result, no review flag
+  ---
+  duration_ms: 5.153047
+  type: 'test'
+  ...
+# Subtest: docs: tool_not_allowed is described as n8n 2.49.9 behaves (an unlisted tool call is not run, a named one is rejected)
+ok 26 - docs: tool_not_allowed is described as n8n 2.49.9 behaves (an unlisted tool call is not run, a named one is rejected)
+  ---
+  duration_ms: 1.032145
+  type: 'test'
+  ...
+# Subtest: AI prompt: only ticket id, tier, subject, message and the rule result go to the model, as one JSON value
+ok 27 - AI prompt: only ticket id, tier, subject, message and the rule result go to the model, as one JSON value
+  ---
+  duration_ms: 1.823735
+  type: 'test'
+  ...
+# Subtest: CRM step: lookup only for valid tickets with a configured http(s) address
+ok 28 - CRM step: lookup only for valid tickets with a configured http(s) address
+  ---
+  duration_ms: 1.799351
+  type: 'test'
+  ...
+# Subtest: CRM step: pagination, retry with backoff on 429/5xx, readable failure messages
+ok 29 - CRM step: pagination, retry with backoff on 429/5xx, readable failure messages
+  ---
+  duration_ms: 6.190596
+  type: 'test'
+  ...
+# Subtest: knowledge-base tool: keyword search over the bundled articles, input as object or string
+ok 30 - knowledge-base tool: keyword search over the bundled articles, input as object or string
+  ---
+  duration_ms: 2.117827
+  type: 'test'
+  ...
+# Subtest: notification: Slack-style {text, blocks}, counts and ticket ids only
+ok 31 - notification: Slack-style {text, blocks}, counts and ticket ids only
+  ---
+  duration_ms: 0.674507
+  type: 'test'
+  ...
+# Subtest: docs: the LIVE RUN line in README and SECURITY matches test-output/live-run.md
+ok 32 - docs: the LIVE RUN line in README and SECURITY matches test-output/live-run.md
+  ---
+  duration_ms: 0.707267
+  type: 'test'
+  ...
+# Subtest: live-run forwarder option: tool signatures are kept by id and sent back; calls without one get the placeholder
+ok 33 - live-run forwarder option: tool signatures are kept by id and sent back; calls without one get the placeholder
+  ---
+  duration_ms: 1.162602
+  type: 'test'
+  ...
+1..33
+# tests 33
 # suites 0
-# pass 20
+# pass 33
 # fail 0
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 232.300709
+# duration_ms 264.73323

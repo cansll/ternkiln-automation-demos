@@ -1,0 +1,11 @@
+{
+  "_note": "SAMPLE DATA. Synthetic help-centre articles for the AI agent's knowledge-base tool. Replace them with your own help centre, FAQ or knowledge base.",
+  "articles": [
+    {"id": "KB-101", "title": "Refunds and double charges", "keywords": ["refund", "charged", "charge", "twice", "invoice", "payment", "billing", "vat"], "summary": "Double charges are refunded to the original payment method within 5 business days after the billing team checks the invoice. A corrected invoice can be issued from the billing page."},
+    {"id": "KB-102", "title": "Login problems, crashes and export errors", "keywords": ["login", "crash", "crashes", "error", "password", "app", "bug", "export", "report"], "summary": "Sign out on every device, update the app and try again. If it still fails, support needs the app version, the time of the error and a screenshot of the message."},
+    {"id": "KB-103", "title": "Tracking and damaged deliveries", "keywords": ["package", "tracking", "delivery", "shipped", "order", "damaged", "replacement", "courier"], "summary": "The tracking number is in the shipping email. Damaged items are replaced free of charge once support has a photo of the damage."},
+    {"id": "KB-104", "title": "Changing your plan", "keywords": ["plan", "upgrade", "annual", "subscription", "account", "downgrade"], "summary": "Plans are changed from the account page. Moving to an annual plan takes effect immediately and the unused part of the monthly plan is credited."},
+    {"id": "KB-105", "title": "Partner and reseller programme", "keywords": ["partner", "partnership", "reseller", "resell", "agency", "agencies", "affiliate"], "summary": "Agencies and resellers can apply to the partner programme from the partners page; applications are answered within two weeks."},
+    {"id": "KB-106", "title": "Meeting the team", "keywords": ["office", "visit", "meet", "meeting", "address", "team"], "summary": "The team works remotely and has no public office. Meetings are arranged by video call through support."}
+  ]
+}

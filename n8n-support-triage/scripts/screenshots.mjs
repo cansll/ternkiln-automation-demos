@@ -34,7 +34,7 @@ await page.keyboard.press("Shift+1").catch(() => {}); // zoom to fit
 await page.waitForTimeout(1000);
 await page.screenshot({ path: `${out}01-workflow-canvas.png` });
 
-// 2) the manual run over the sample tickets, from the executions list
+// 2) the sample run (AI arm and CRM step on, local stand-ins), from the executions list
 const execs = await (await context.request.get(`${base}/rest/executions?filter=${encodeURIComponent(JSON.stringify({ workflowId: id }))}&limit=50`)).json();
 const list = execs.data?.results ?? execs.data ?? [];
 const manual = list.filter((e) => e.mode === "cli" || e.mode === "manual").sort((a, b) => Number(a.id) - Number(b.id))[0] ?? list.at(-1);
@@ -43,12 +43,22 @@ await page.waitForTimeout(6000);
 await settle();
 await page.screenshot({ path: `${out}02-sample-run-execution.png` });
 
-// 3) the classifier output for the 13 sample tickets (open the node inside the execution preview)
-const sel = '.vue-flow__node:has-text("Validate and classify")';
+// 3) the output table: the 7 triaged tickets with the agent's category, priority, draft reply, tools and CRM data
+const sel = '.vue-flow__node:has-text("Triaged row")';
 const scope = (await page.locator(sel).count()) ? page : page.frameLocator("iframe").first();
 await scope.locator(sel).first().dblclick({ timeout: 15000 });
 await page.waitForTimeout(2500);
-await page.screenshot({ path: `${out}03-classifier-output.png` });
+// Widen the output panel: drag the parameter panel's handle to the left edge, so the table shows its columns.
+const handle = page.locator('[data-test-id="panel-drag-button"]').first();
+if (await handle.count()) {
+  const box = await handle.boundingBox();
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(60, box.y + box.height / 2, { steps: 20 });
+  await page.mouse.up();
+  await page.waitForTimeout(1000);
+}
+await page.screenshot({ path: `${out}03-triage-output.png` });
 
 await browser.close();
 console.log("screenshots written to", out);

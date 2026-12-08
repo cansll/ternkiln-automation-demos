@@ -4,7 +4,7 @@
 
 | Demo | What it shows | Stack | Tests |
 |---|---|---|---|
-| [n8n-support-triage](n8n-support-triage/) | Webhook with a secret header or batch intake → validation → duplicate check → deterministic classification and priority → CSV outputs and a local log, with error branches. Google Sheets and AI steps included as disabled templates for your own credentials. | n8n 2.49.9 | 20 static + end-to-end run in a real local n8n |
+| [n8n-support-triage](n8n-support-triage/) | Webhook with a secret header or batch intake → validation, duplicate check and rule-based classification → CRM lookup over a REST API (API-key header, pagination, retry with backoff) → n8n AI Agent with two tools (`lookup_customer`, `search_knowledge_base`) returning a checked JSON answer, with fallback to the rule result and a review queue → CSV outputs, a local log and an optional summary webhook. Google Sheets stays a disabled template for your own credentials. Includes a recorded live run. | n8n 2.49.9 | 33 static + end-to-end run in a real local n8n |
 | [mcp-crm-server](mcp-crm-server/) | MCP server with four validated tools (list, search, read, add note) over a CRM REST API, wired to a local mock with sample data. | TypeScript, MCP SDK 1.32 | 25 client tests + 16 MCP Inspector CLI calls |
 | [sheets-sales-cleanup](sheets-sales-cleanup/) | 80 messy orders → clean table, exceptions list, formula summary, dashboard, weekly report email (dry run) and a weekly trigger. Same rules for Google Sheets and Excel. | Apps Script, openpyxl | 16 Node + 7 workbook tests (LibreOffice recalculation) |
 
