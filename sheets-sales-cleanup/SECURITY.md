@@ -37,7 +37,7 @@ Tests: `tests/apps_script.test.mjs` (section "security") and `tests/test_workboo
 
 ## Remaining risk
 
-- **The apostrophe behaviour was verified with the test stand-in and LibreOffice, not on Google's servers.** It is the documented way to enter text in Sheets, but run the README setup once with a test row such as `=1+1` in the product column and confirm that the Clean sheet shows the text.
+- **The apostrophe behaviour was verified with the test stand-in and LibreOffice, not on Google's servers.** It is the documented way to enter text in Sheets, but run the README setup once with a test row whose product is `=1+1` (add it to a copy of `data/orders_raw.csv` before the import in step 1, as the README's "Limits" section shows) and confirm that the Clean sheet shows the text `=1+1`, not `2`.
 - **CSV files show the apostrophe** in programs that do not treat it as a text marker, and anything that reads the CSV by program should strip one leading apostrophe.
 - **Other spreadsheet programs or later editing** can turn text back into a formula, for example if someone removes the apostrophe by hand or pastes values into a new sheet with conversion enabled.
 - **Data quality is not security.** The script accepts any customer or product text that is not a formula; it does not detect fake orders.

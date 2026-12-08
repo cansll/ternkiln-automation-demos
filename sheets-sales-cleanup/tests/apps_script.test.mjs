@@ -156,6 +156,24 @@ function hostileRows() {
   return rows;
 }
 
+test("summary sheet: the two charts have a fixed size and cover neither each other nor the table", () => {
+  const g = pipeline();
+  g.gas.buildSummary();
+  const sheet = g.sheets.get("Summary");
+  const charts = sheet.getCharts();
+  assert.equal(charts.length, 2);
+  for (const c of charts) {
+    assert.ok(Number.isInteger(c.options.width) && Number.isInteger(c.options.height), "width and height set explicitly");
+    assert.ok(c.position, "position set");
+  }
+  const overlap = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+  const [a, b] = charts.map((c) => sheet.chartRect(c));
+  const table = sheet.usedRect();
+  assert.deepEqual([table.rows, table.cols], [20, 7], "Summary table is A1:G20");
+  assert.ok(!overlap(a, b), `charts overlap: ${JSON.stringify([a, b])}`);
+  assert.ok(!overlap(a, table) && !overlap(b, table), `a chart covers the table: ${JSON.stringify([a, b, table])}`);
+});
+
 test("security: the mock treats strings like Google Sheets does (= starts a formula, ' means text)", () => {
   const g = createGas(raw());
   const sheet = g.sheets.get("Raw");

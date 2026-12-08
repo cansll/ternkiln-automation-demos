@@ -36,7 +36,12 @@ class Range {
 }
 
 class Sheet {
-  constructor(name, data = []) { Object.assign(this, { name, data, formulas: {}, charts: [] }); return chainable(this); }
+  constructor(name, data = []) { Object.assign(this, { name, data, formulas: {}, charts: [], colWidths: {}, rowHeights: {} }); return chainable(this); }
+  // Pixel sizes Google Sheets uses for a new sheet; the script may change them per column/row.
+  setColumnWidth(col, px) { this.colWidths[col] = px; return this; }
+  setRowHeight(row, px) { this.rowHeights[row] = px; return this; }
+  getColumnWidth(col) { return this.colWidths[col] ?? 100; }
+  getRowHeight(row) { return this.rowHeights[row] ?? 21; }
   set(row, col, v) { while (this.data.length < row) this.data.push([]); this.data[row - 1][col - 1] = v; }
   // Google Sheets reads a string passed to setValue(s)/appendRow like typed input: a leading
   // apostrophe means "plain text" (the apostrophe itself is not stored), and a leading = starts
@@ -59,7 +64,35 @@ class Sheet {
   getCharts() { return [...this.charts]; }
   removeChart(c) { this.charts = this.charts.filter((x) => x !== c); }
   insertChart(c) { this.charts.push(c); }
-  newChart() { const spec = { options: {} }; const b = chainable({ setChartType: (t) => ((spec.type = t), b), addRange: (r) => ((spec.range = r), b), setOption: (k, v) => ((spec.options[k] = v), b), build: () => spec }); return b; }
+  newChart() {
+    const spec = { options: {} };
+    const b = chainable({
+      setChartType: (t) => ((spec.type = t), b),
+      addRange: (r) => ((spec.range = r), b),
+      setOption: (k, v) => ((spec.options[k] = v), b),
+      setPosition: (row, col, offsetX, offsetY) => ((spec.position = { row, col, offsetX, offsetY }), b),
+      build: () => spec,
+    });
+    return b;
+  }
+  // Pixel box {x, y, w, h} of an inserted chart: anchor cell + offsets, size from the width/height
+  // options. Without them Google uses its own default size (assumed 600 x 371 here).
+  chartRect(spec) {
+    const p = spec.position ?? { row: 1, col: 1, offsetX: 0, offsetY: 0 };
+    let x = p.offsetX, y = p.offsetY;
+    for (let c = 1; c < p.col; c++) x += this.getColumnWidth(c);
+    for (let r = 1; r < p.row; r++) y += this.getRowHeight(r);
+    return { x, y, w: spec.options.width ?? 600, h: spec.options.height ?? 371 };
+  }
+  // Pixel box of the smallest A1 range that holds every non-empty cell.
+  usedRect() {
+    let rows = 0, cols = 0;
+    this.data.forEach((line, r) => (line ?? []).forEach((v, c) => { if (v !== "" && v !== undefined && v !== null) { rows = Math.max(rows, r + 1); cols = Math.max(cols, c + 1); } }));
+    let w = 0, h = 0;
+    for (let c = 1; c <= cols; c++) w += this.getColumnWidth(c);
+    for (let r = 1; r <= rows; r++) h += this.getRowHeight(r);
+    return { x: 0, y: 0, w, h, rows, cols };
+  }
 }
 
 export function createGas(rawRows) {

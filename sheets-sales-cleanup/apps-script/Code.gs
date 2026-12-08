@@ -32,6 +32,8 @@ var REGION_MAP = { n: 'North', north: 'North', s: 'South', south: 'South', e: 'E
 var STATUS_MAP = { paid: 'Paid', refunded: 'Refunded', cancelled: 'Cancelled', canceled: 'Cancelled' };
 var CATEGORIES = ['Electronics', 'Home & Garden', 'Office Supplies', 'Sports'];
 var REGIONS = ['North', 'South', 'East', 'West'];
+// Summary chart layout: the table ends in column G (7); charts are WIDTH x HEIGHT pixels.
+var SUMMARY_CHART = { TABLE_LAST_COL: 7, FIRST_ROW: 3, WIDTH: 480, HEIGHT: 300, ROW_PX: 21, GAP_ROWS: 1 };
 var MONTHS = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
 
 /* ---------- menu and entry points ---------- */
@@ -82,10 +84,16 @@ function buildSummary() {
   sheet.getRange('E18:E20').setNumberFormat('$#,##0.00');
   sheet.getRange('G4:G7').setNumberFormat('0.0%');
   sheet.getRange('G11:G14').setNumberFormat('0.0%');
+  // Charts sit to the right of the table (A1:G20), one empty column apart, stacked with a gap.
+  // Rows are 21 px high by default, so the second chart starts below the first one's last row.
+  var col = SUMMARY_CHART.TABLE_LAST_COL + 2;
+  var secondRow = SUMMARY_CHART.FIRST_ROW + Math.ceil(SUMMARY_CHART.HEIGHT / SUMMARY_CHART.ROW_PX) + SUMMARY_CHART.GAP_ROWS;
   sheet.insertChart(sheet.newChart().setChartType(Charts.ChartType.BAR).addRange(sheet.getRange('D3:E7'))
-    .setPosition(22, 4, 0, 0).setOption('title', 'Paid revenue by category').build());
+    .setPosition(SUMMARY_CHART.FIRST_ROW, col, 0, 0).setOption('width', SUMMARY_CHART.WIDTH).setOption('height', SUMMARY_CHART.HEIGHT)
+    .setOption('title', 'Paid revenue by category').build());
   sheet.insertChart(sheet.newChart().setChartType(Charts.ChartType.LINE).addRange(sheet.getRange('D17:E20'))
-    .setPosition(22, 9, 0, 0).setOption('title', 'Paid revenue by month').build());
+    .setPosition(secondRow, col, 0, 0).setOption('width', SUMMARY_CHART.WIDTH).setOption('height', SUMMARY_CHART.HEIGHT)
+    .setOption('title', 'Paid revenue by month').build());
 }
 
 /** Weekly report. DRY_RUN (default) only logs; it never calls MailApp. */

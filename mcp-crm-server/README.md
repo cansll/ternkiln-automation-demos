@@ -19,7 +19,7 @@ Read-only tools carry the `readOnlyHint` annotation. If the API is down or slow 
 
 ## Run it (about 5 minutes)
 
-Requires Node.js 20 or newer.
+Requires Node.js 20 or newer (tests pass on Node.js 20 and 22).
 
 ```bash
 npm install
@@ -74,6 +74,20 @@ The mock's routes (`GET /records`, `GET /records/:id`, `POST /records/:id/notes`
 
 Full review, setup duties and remaining risk: [SECURITY.md](SECURITY.md).
 
+## Limits
+
+This sample does not include:
+
+- MCP resources or prompts. It has four tools only.
+- A database connector. It talks to one REST API (here, the local mock).
+- A remote (HTTP) transport or a hosting guide. It runs over stdio as a local process that your MCP client starts.
+- A Python version. It is TypeScript only.
+- A test against a real CRM login. The mock needs no key, so the tests do not show `CRM_API_KEY` being accepted by a real API; try your CRM's sandbox first.
+- A rate limit, an audit log or a cap on the size of API answers (see [SECURITY.md](SECURITY.md)).
+- Full protection against instructions hidden in CRM text; keep confirmation prompts on.
+- Saved notes. Notes added to the mock live in memory only.
+- A Claude Code project setup (custom commands, team configuration). It is an MCP server only.
+
 ## Tests
 
 | Command | What it checks | Result |
@@ -100,6 +114,15 @@ scripts/inspector-check.mjs   Inspector CLI checks
 scripts/screenshots.mjs  gallery screenshots
 inspector.config.json    Inspector / MCP client config for the demo
 SECURITY.md              security review, setup duties, remaining risk
+CHANGELOG.md             version history
 ```
+
+## Version, updates and support
+
+Version 1.0.0 (2026-12-07), documentation updated 2026-12-08. Changes: [CHANGELOG.md](CHANGELOG.md).
+
+**Updates.** Each update replaces the ZIP on the samples page (https://ternkiln-studio.netlify.app/samples/) and is listed in the CHANGELOG.md inside it. Code fixes get a new version number; documentation-only changes keep the number and are listed by date. To see whether your copy is current, compare the top entry of CHANGELOG.md in that ZIP with the one in your copy. If your copy runs fewer than 25 tests in `npm test`, it is the first copy from before 2026-12-07 19:48 UTC: replace it.
+
+**Support.** Questions, a bug or a security report: ternkilnstudio@gmail.com. Please include the version and the command you ran.
 
 Sources and licences: [SOURCES.md](SOURCES.md). Licence: MIT ([LICENSE](LICENSE)).

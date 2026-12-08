@@ -2,7 +2,7 @@
 
 | What | Version | Licence | Used for |
 |---|---|---|---|
-| This demo (Apps Script, scripts, tests, sample data) | 1.0.0 | MIT | everything in this folder |
+| This demo (Apps Script, scripts, tests, sample data) | 1.0.1 | MIT | everything in this folder |
 | Google Apps Script services (SpreadsheetApp, Charts, MailApp, ScriptApp) | V8 runtime | Google terms | runs in your own Google account |
 | Node.js | 20+ (tested on 22) | MIT | pipeline runner and tests; no npm packages |
 | [openpyxl](https://foss.heptapod.net/openpyxl/openpyxl) | 3.1.5 | MIT | builds the .xlsx |

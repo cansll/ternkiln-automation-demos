@@ -22,7 +22,7 @@ Scenarios covered by the sample data: valid tickets in each category, missing fi
 
 ## Import and run (about 10 minutes)
 
-Tested with **n8n 2.49.9** (self-hosted). n8n Cloud works too, but it cannot write files to disk: use the Google Sheets template node there.
+Tested with **n8n 2.49.9** (self-hosted). Not tested on n8n Cloud: files written to disk there aren't guaranteed to be kept, so the CSV and log outputs need another destination there.
 
 1. **Import:** in n8n, *Create workflow → ⋯ → Import from file* and pick [workflow/support-ticket-triage.json](workflow/support-ticket-triage.json). Or on the command line: `n8n import:workflow --input=workflow/support-ticket-triage.json`.
 2. **Webhook secret:** open `Webhook: new ticket` and under *Credential for Header Auth* choose *Create new credential*. Name: `X-Webhook-Secret`. Value: a long random string, for example the output of `openssl rand -hex 32`. Save. The secret is stored encrypted in your n8n; the workflow file contains no credential. n8n does not publish the workflow until this credential is set, and a request without the right header gets HTTP 403. The sample run in step 4 works without it.
