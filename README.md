@@ -12,6 +12,6 @@ Each folder has its own README (setup, how to connect your own services, tests),
 
 Questions or a similar project: ternkilnstudio@gmail.com
 
-Order a fixed-price package on Fiverr: [Google Sheets automation and Excel cleanup](https://www.fiverr.com/ternkilnstudio/automate-google-sheets-with-apps-script-and-clean-up-excel-or-sheets-data).
+Order a fixed-price package on Fiverr: [n8n workflow with AI agent and API integrations](https://www.fiverr.com/ternkilnstudio/build-your-n8n-automation-workflow-with-ai-agents) · [Google Sheets automation and Excel cleanup](https://www.fiverr.com/ternkilnstudio/automate-google-sheets-with-apps-script-and-clean-up-excel-or-sheets-data).
 
 Licence: MIT ([LICENSE](LICENSE)).
